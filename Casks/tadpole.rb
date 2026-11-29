@@ -1,6 +1,6 @@
 cask "tadpole" do
-  version "0.1.1"
-  sha256 "c23b7a7e3b5fc52f01d72869fb13d627546a4fc91b1427616106af140effeb1c"
+  version "0.1.2"
+  sha256 "1fe7e1546db79346d34ae943050e2160b156eb7dcc6359d9e0396b51316b1727"
 
   url "https://github.com/malen/homebrew-tadpole/releases/download/v#{version}/Tadpole-#{version}-arm64.zip"
   name "Tadpole"
